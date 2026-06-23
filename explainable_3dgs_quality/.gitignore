@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Outputs are generated artifacts. Keep only outputs/.gitkeep in version control.
+data/scenes/
+outputs/*
+!outputs/.gitkeep
+outputs/**/*.pkl
+outputs/**/*.joblib
+outputs/**/*.gpkg

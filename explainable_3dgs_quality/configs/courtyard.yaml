@@ -1,0 +1,38 @@
+{
+  "project": {
+    "name": "eth3d_courtyard_quality",
+    "task": "classification",
+    "random_seed": 20260617
+  },
+  "paths": {
+    "manifest": "data/scene_manifest.example.json",
+    "units": "outputs/tables/courtyard_spatial_units.csv",
+    "features": "outputs/tables/courtyard_features.csv",
+    "predictions": "outputs/tables/courtyard_predictions.csv",
+    "model": "outputs/models/courtyard_quality_model.json",
+    "explanations": "outputs/explanations/courtyard_feature_importance.json",
+    "gis": "outputs/gis/courtyard_quality_layer.geojson"
+  },
+  "spatial_units": {
+    "mode": "voxel",
+    "scene_root": "F:/gs/datasets/eth3d_courtyard_3dgs",
+    "sparse_dir": "F:/gs/datasets/eth3d_courtyard_3dgs/sparse/0",
+    "voxel_size": 5.0,
+    "patch_size": 1.0,
+    "demo_count": 25,
+    "cell_size": 1.0
+  },
+  "features": {
+    "synthetic_demo": false
+  },
+  "model": {
+    "default": "random_forest",
+    "fallback": "rule_based",
+    "target_column": "target_error",
+    "quality_label_column": "quality_label"
+  },
+  "quality": {
+    "measurable_error_max": 0.03,
+    "caution_error_max": 0.08
+  }
+}

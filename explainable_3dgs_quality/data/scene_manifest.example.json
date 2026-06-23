@@ -1,0 +1,11 @@
+{
+  "scene_id": "demo_scene",
+  "description": "Synthetic placeholder scene for the first engineering scaffold.",
+  "images": [],
+  "camera_poses": null,
+  "sfm": null,
+  "gaussians": null,
+  "ground_truth": null,
+  "weak_truth": null,
+  "coordinate_reference_system": null
+}

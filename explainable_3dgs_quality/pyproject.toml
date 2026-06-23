@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gsp-quality"
+version = "0.1.0"
+description = "Explainable local geometry quality prediction framework for 3D Gaussian Splatting."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "3DGS Quality Project" }]
+dependencies = [
+  "numpy>=1.24",
+  "opencv-python>=4.8",
+]
+
+[project.optional-dependencies]
+ml = ["scikit-learn>=1.3", "joblib>=1.3"]
+explain = ["shap>=0.44"]
+gis = ["geopandas>=0.14", "shapely>=2.0"]
+yaml = ["PyYAML>=6.0"]
+test = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+  "arguments",
+  "quality_scene",
+  "quality_features",
+  "quality_predictor",
+  "quality_layers",
+  "utils",
+  "scripts",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

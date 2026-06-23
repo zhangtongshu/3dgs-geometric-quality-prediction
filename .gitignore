@@ -1,0 +1,38 @@
+# Large datasets and raw experiment data
+/datasets/
+/eth3d_terrace/
+/transfer/
+
+# Generated outputs and local data copies
+/explainable_3dgs_quality/data/images/
+/explainable_3dgs_quality/data/sparse/
+/explainable_3dgs_quality/data/ground_truth/
+/explainable_3dgs_quality/outputs/
+
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+.conda/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Model checkpoints and large generated artifacts
+*.ckpt
+*.pth
+*.pt
+*.ply
+*.obj
+*.7z
+*.rar
+*.zip

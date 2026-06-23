@@ -1,0 +1,38 @@
+{
+  "project": {
+    "name": "explainable_3dgs_quality_demo",
+    "task": "classification",
+    "random_seed": 20260617
+  },
+  "paths": {
+    "manifest": "data/scene_manifest.example.json",
+    "units": "outputs/tables/spatial_units.csv",
+    "features": "outputs/tables/features.csv",
+    "predictions": "outputs/tables/predictions.csv",
+    "model": "outputs/models/quality_model.json",
+    "explanations": "outputs/explanations/feature_importance.json",
+    "gis": "outputs/gis/quality_layer.geojson"
+  },
+  "spatial_units": {
+    "mode": "auto",
+    "scene_root": "data",
+    "sparse_dir": "data/sparse/0",
+    "voxel_size": 5.0,
+    "patch_size": 1.0,
+    "demo_count": 25,
+    "cell_size": 1.0
+  },
+  "features": {
+    "synthetic_demo": true
+  },
+  "model": {
+    "default": "random_forest",
+    "fallback": "rule_based",
+    "target_column": "target_error",
+    "quality_label_column": "quality_label"
+  },
+  "quality": {
+    "measurable_error_max": 0.03,
+    "caution_error_max": 0.08
+  }
+}
